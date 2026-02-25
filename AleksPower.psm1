@@ -33,4 +33,5 @@ function Get-ADFSMO {
 }
 New-Alias -Name adfsmo -Value Get-ADFSMO -Description "Show server hosting AD FSMO Roles"
 
-Export-ModuleMember -alias * -Function *
+Export-ModuleMember -Function Get-StoppedServices, Get-RunningServices, Get-LikeServices, Get-ADFSMO `
+                    -Alias gss, grs, gls, adfsmo
